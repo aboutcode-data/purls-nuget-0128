@@ -17,3 +17,5 @@
 - pkg:nuget/kokos-me-dotnet-evodoc-proxy.SDK@1.3.0-feature.feature-285-rivoluzione-note-parte-2.4
 - pkg:nuget/kokos-me-dotnet-evodoc-proxy.SDK@1.4.0-dev-0
 - pkg:nuget/kokos-me-dotnet-evodoc-proxy.SDK@1.4.0-dev-12
+- pkg:nuget/kokos-me-dotnet-evodoc-proxy.SDK@1.5.1-dev-0
+- pkg:nuget/kokos-me-dotnet-evodoc-proxy.SDK@1.5.2-feature.feat-694-usercode-history.695
