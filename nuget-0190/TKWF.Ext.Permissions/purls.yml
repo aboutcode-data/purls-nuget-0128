@@ -1,4 +1,6 @@
 - pkg:nuget/TKWF.Ext.Permissions@0.9.1
+- pkg:nuget/TKWF.Ext.Permissions@0.9.10-preview.0.25
+- pkg:nuget/TKWF.Ext.Permissions@0.9.10-preview.0.55
 - pkg:nuget/TKWF.Ext.Permissions@0.9.4-preview.0.9
 - pkg:nuget/TKWF.Ext.Permissions@0.9.5-preview.0.50
 - pkg:nuget/TKWF.Ext.Permissions@0.9.5-preview.0.75
