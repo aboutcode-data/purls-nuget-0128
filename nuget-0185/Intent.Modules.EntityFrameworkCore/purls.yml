@@ -85,3 +85,4 @@
 - pkg:nuget/Intent.Modules.EntityFrameworkCore@5.0.8
 - pkg:nuget/Intent.Modules.EntityFrameworkCore@5.0.9
 - pkg:nuget/Intent.Modules.EntityFrameworkCore@5.0.9-pre.4
+- pkg:nuget/Intent.Modules.EntityFrameworkCore@5.3.1
