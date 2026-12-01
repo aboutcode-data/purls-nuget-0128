@@ -7,3 +7,5 @@
 - pkg:nuget/Platform.Maui.Essentials.TvOS@0.6.0-preview.203
 - pkg:nuget/Platform.Maui.Essentials.TvOS@0.6.0-preview.205
 - pkg:nuget/Platform.Maui.Essentials.TvOS@0.7.0-beta1
+- pkg:nuget/Platform.Maui.Essentials.TvOS@0.7.0-beta5
+- pkg:nuget/Platform.Maui.Essentials.TvOS@0.7.0-preview.214
