@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.Quo.HttpClients@11.0.170
 - pkg:nuget/Soenneker.Quo.HttpClients@11.0.177
 - pkg:nuget/Soenneker.Quo.HttpClients@11.0.179
+- pkg:nuget/Soenneker.Quo.HttpClients@11.0.186
 - pkg:nuget/Soenneker.Quo.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Quo.HttpClients@4.0.109
 - pkg:nuget/Soenneker.Quo.HttpClients@4.0.114
