@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.PullRequests@11.0.2118
 - pkg:nuget/Soenneker.GitHub.Repositories.PullRequests@11.0.2124
 - pkg:nuget/Soenneker.GitHub.Repositories.PullRequests@11.0.2128
+- pkg:nuget/Soenneker.GitHub.Repositories.PullRequests@11.0.2130
+- pkg:nuget/Soenneker.GitHub.Repositories.PullRequests@11.0.2134
 - pkg:nuget/Soenneker.GitHub.Repositories.PullRequests@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories.PullRequests@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.PullRequests@3.0.100
