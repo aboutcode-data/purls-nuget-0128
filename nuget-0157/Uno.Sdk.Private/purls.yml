@@ -1074,4 +1074,6 @@
 - pkg:nuget/Uno.Sdk.Private@7.1.0-dev.635
 - pkg:nuget/Uno.Sdk.Private@7.1.0-dev.645
 - pkg:nuget/Uno.Sdk.Private@7.1.0-dev.653
+- pkg:nuget/Uno.Sdk.Private@7.1.0-dev.673
+- pkg:nuget/Uno.Sdk.Private@7.1.0-dev.677
 - pkg:nuget/Uno.Sdk.Private@7.1.0-dev.77
