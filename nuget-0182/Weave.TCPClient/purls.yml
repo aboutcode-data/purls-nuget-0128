@@ -13,6 +13,8 @@
 - pkg:nuget/Weave.TCPClient@2.0.1
 - pkg:nuget/Weave.TCPClient@2.0.10
 - pkg:nuget/Weave.TCPClient@2.0.11
+- pkg:nuget/Weave.TCPClient@2.0.12
+- pkg:nuget/Weave.TCPClient@2.0.13
 - pkg:nuget/Weave.TCPClient@2.0.2
 - pkg:nuget/Weave.TCPClient@2.0.3
 - pkg:nuget/Weave.TCPClient@2.0.4
