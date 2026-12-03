@@ -6,4 +6,5 @@
 - pkg:nuget/Jellyfin.Database.Implementations@10.11.0-rc7
 - pkg:nuget/Jellyfin.Database.Implementations@10.11.0-rc8
 - pkg:nuget/Jellyfin.Database.Implementations@10.11.7
+- pkg:nuget/Jellyfin.Database.Implementations@12.0.0
 - pkg:nuget/Jellyfin.Database.Implementations@12.0.0-rc3
