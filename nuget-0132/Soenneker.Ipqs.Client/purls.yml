@@ -6,6 +6,9 @@
 - pkg:nuget/Soenneker.Ipqs.Client@11.0.1698
 - pkg:nuget/Soenneker.Ipqs.Client@11.0.1703
 - pkg:nuget/Soenneker.Ipqs.Client@11.0.1704
+- pkg:nuget/Soenneker.Ipqs.Client@11.0.1708
+- pkg:nuget/Soenneker.Ipqs.Client@11.0.1710
+- pkg:nuget/Soenneker.Ipqs.Client@11.0.1713
 - pkg:nuget/Soenneker.Ipqs.Client@2.1.1
 - pkg:nuget/Soenneker.Ipqs.Client@2.1.10
 - pkg:nuget/Soenneker.Ipqs.Client@2.1.100
