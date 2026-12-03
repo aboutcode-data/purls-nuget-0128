@@ -11,5 +11,8 @@
 - pkg:nuget/Console.Lib.Inspector@5.34.2921%2B053207197c1911f725bf3d3f8c479994ef7bb92b
 - pkg:nuget/Console.Lib.Inspector@5.36.2961%2B228ce5e06769c8ba79f92019b0f863f7d050658a
 - pkg:nuget/Console.Lib.Inspector@5.38.3031%2B78a4a15035066b6cbda8e43a8fb183457306a6c8
+- pkg:nuget/Console.Lib.Inspector@5.41.3151%2B428914c70a85b7c2f068c01ba38d8cc66d2e5d97
+- pkg:nuget/Console.Lib.Inspector@5.43.3241%2B2e441c9512885c3d3df03f8fe8297de9bae60928
+- pkg:nuget/Console.Lib.Inspector@5.44.3291%2B6859addb88acbf44c5f2a12298df76c73b524117
 - pkg:nuget/Console.Lib.Inspector@5.6.2061%2B1741428a493a6777af3439b5761ec681938d8223
 - pkg:nuget/Console.Lib.Inspector@5.6.2091%2Be2dfe28291ec4b8c3c3e72ce2db35eab74a0e9be
