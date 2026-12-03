@@ -13,3 +13,6 @@
 - pkg:nuget/DenOfIzGraphics@0.6.8-alpha
 - pkg:nuget/DenOfIzGraphics@0.7.2-alpha
 - pkg:nuget/DenOfIzGraphics@0.7.6-alpha
+- pkg:nuget/DenOfIzGraphics@1.0.1
+- pkg:nuget/DenOfIzGraphics@1.2.1
+- pkg:nuget/DenOfIzGraphics@1.2.2

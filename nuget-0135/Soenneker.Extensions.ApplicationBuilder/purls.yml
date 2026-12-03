@@ -3,6 +3,9 @@
 - pkg:nuget/Soenneker.Extensions.ApplicationBuilder@11.0.343
 - pkg:nuget/Soenneker.Extensions.ApplicationBuilder@11.0.347
 - pkg:nuget/Soenneker.Extensions.ApplicationBuilder@11.0.349
+- pkg:nuget/Soenneker.Extensions.ApplicationBuilder@11.0.358
+- pkg:nuget/Soenneker.Extensions.ApplicationBuilder@11.0.360
+- pkg:nuget/Soenneker.Extensions.ApplicationBuilder@11.0.361
 - pkg:nuget/Soenneker.Extensions.ApplicationBuilder@3.0.1
 - pkg:nuget/Soenneker.Extensions.ApplicationBuilder@3.0.10
 - pkg:nuget/Soenneker.Extensions.ApplicationBuilder@3.0.11
