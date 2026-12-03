@@ -30,3 +30,5 @@
 - pkg:nuget/Prowl.Paper@2.8.6
 - pkg:nuget/Prowl.Paper@3.2.1
 - pkg:nuget/Prowl.Paper@3.6.8
+- pkg:nuget/Prowl.Paper@3.8.2
+- pkg:nuget/Prowl.Paper@3.8.5
