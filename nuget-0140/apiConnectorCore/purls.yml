@@ -9,3 +9,5 @@
 - pkg:nuget/apiConnectorCore@1.0.0.8
 - pkg:nuget/apiConnectorCore@1.0.0.9
 - pkg:nuget/apiConnectorCore@1.0.1
+- pkg:nuget/apiConnectorCore@1.0.15
+- pkg:nuget/apiConnectorCore@1.0.16
