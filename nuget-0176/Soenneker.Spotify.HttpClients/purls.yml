@@ -5,6 +5,11 @@
 - pkg:nuget/Soenneker.Spotify.HttpClients@11.0.173
 - pkg:nuget/Soenneker.Spotify.HttpClients@11.0.178
 - pkg:nuget/Soenneker.Spotify.HttpClients@11.0.184
+- pkg:nuget/Soenneker.Spotify.HttpClients@11.0.189
+- pkg:nuget/Soenneker.Spotify.HttpClients@11.0.191
+- pkg:nuget/Soenneker.Spotify.HttpClients@11.0.193
+- pkg:nuget/Soenneker.Spotify.HttpClients@11.0.194
+- pkg:nuget/Soenneker.Spotify.HttpClients@11.0.198
 - pkg:nuget/Soenneker.Spotify.HttpClients@4.0.103
 - pkg:nuget/Soenneker.Spotify.HttpClients@4.0.115
 - pkg:nuget/Soenneker.Spotify.HttpClients@4.0.116
