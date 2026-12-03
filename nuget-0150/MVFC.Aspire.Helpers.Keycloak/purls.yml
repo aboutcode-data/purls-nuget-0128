@@ -1,4 +1,7 @@
 - pkg:nuget/MVFC.Aspire.Helpers.Keycloak@10.1.0
+- pkg:nuget/MVFC.Aspire.Helpers.Keycloak@11.0.0
+- pkg:nuget/MVFC.Aspire.Helpers.Keycloak@11.0.1
+- pkg:nuget/MVFC.Aspire.Helpers.Keycloak@12.2.0
 - pkg:nuget/MVFC.Aspire.Helpers.Keycloak@6.2.0
 - pkg:nuget/MVFC.Aspire.Helpers.Keycloak@6.4.0
 - pkg:nuget/MVFC.Aspire.Helpers.Keycloak@6.4.2
