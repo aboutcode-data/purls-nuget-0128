@@ -58,3 +58,4 @@
 - pkg:nuget/MassiveJobs.Core@0.7.1
 - pkg:nuget/MassiveJobs.Core@0.8.0
 - pkg:nuget/MassiveJobs.Core@0.8.1
+- pkg:nuget/MassiveJobs.Core@1.0.1
