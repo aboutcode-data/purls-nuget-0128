@@ -1,5 +1,7 @@
 - pkg:nuget/Jumoo.TranslationManager.Crowdin@16.0.0
 - pkg:nuget/Jumoo.TranslationManager.Crowdin@16.0.1
+- pkg:nuget/Jumoo.TranslationManager.Crowdin@17.2.2
+- pkg:nuget/Jumoo.TranslationManager.Crowdin@17.2.3
 - pkg:nuget/Jumoo.TranslationManager.Crowdin@9.0.0
 - pkg:nuget/Jumoo.TranslationManager.Crowdin@9.0.1
 - pkg:nuget/Jumoo.TranslationManager.Crowdin@9.0.10
