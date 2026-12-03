@@ -31,3 +31,4 @@
 - pkg:nuget/ExamineX.ElasticSearch.Umbraco@6.3.4
 - pkg:nuget/ExamineX.ElasticSearch.Umbraco@7.0.2
 - pkg:nuget/ExamineX.ElasticSearch.Umbraco@7.0.3
+- pkg:nuget/ExamineX.ElasticSearch.Umbraco@8.0.0-rc.2
