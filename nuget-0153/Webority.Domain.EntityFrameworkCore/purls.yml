@@ -1,0 +1,10 @@
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.11.0
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.12.1
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.14.0
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.16.0
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.19.1
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.29.0
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.31.2
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.32.0
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.4.3
+- pkg:nuget/Webority.Domain.EntityFrameworkCore@0.73.1
