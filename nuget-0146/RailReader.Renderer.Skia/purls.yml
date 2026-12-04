@@ -27,3 +27,4 @@
 - pkg:nuget/RailReader.Renderer.Skia@0.89.0
 - pkg:nuget/RailReader.Renderer.Skia@0.9.0
 - pkg:nuget/RailReader.Renderer.Skia@0.96.0
+- pkg:nuget/RailReader.Renderer.Skia@0.99.0

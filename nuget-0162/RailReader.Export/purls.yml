@@ -18,3 +18,5 @@
 - pkg:nuget/RailReader.Export@0.88.0
 - pkg:nuget/RailReader.Export@0.89.0
 - pkg:nuget/RailReader.Export@0.96.0
+- pkg:nuget/RailReader.Export@0.98.0
+- pkg:nuget/RailReader.Export@0.99.0
