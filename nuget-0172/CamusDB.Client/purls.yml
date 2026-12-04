@@ -8,6 +8,13 @@
 - pkg:nuget/CamusDB.Client@0.0.8-alpha
 - pkg:nuget/CamusDB.Client@0.0.9-alpha
 - pkg:nuget/CamusDB.Client@0.1.1-alpha
+- pkg:nuget/CamusDB.Client@0.12.1
+- pkg:nuget/CamusDB.Client@0.12.3
+- pkg:nuget/CamusDB.Client@0.16.3
+- pkg:nuget/CamusDB.Client@0.17.5
+- pkg:nuget/CamusDB.Client@0.18.0
+- pkg:nuget/CamusDB.Client@0.19.11
+- pkg:nuget/CamusDB.Client@0.19.7
 - pkg:nuget/CamusDB.Client@0.2.2-alpha
 - pkg:nuget/CamusDB.Client@0.5.0
 - pkg:nuget/CamusDB.Client@0.7.2
