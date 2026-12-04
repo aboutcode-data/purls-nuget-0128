@@ -1,3 +1,4 @@
+- pkg:nuget/Arendi.DotNETLibrary.Console@11.0.0-beta1
 - pkg:nuget/Arendi.DotNETLibrary.Console@5.0.0
 - pkg:nuget/Arendi.DotNETLibrary.Console@5.1.0
 - pkg:nuget/Arendi.DotNETLibrary.Console@5.10.0
