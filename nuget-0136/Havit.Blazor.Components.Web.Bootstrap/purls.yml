@@ -304,6 +304,7 @@
 - pkg:nuget/Havit.Blazor.Components.Web.Bootstrap@4.3.5
 - pkg:nuget/Havit.Blazor.Components.Web.Bootstrap@4.3.5-pre1
 - pkg:nuget/Havit.Blazor.Components.Web.Bootstrap@4.3.6-pre1
+- pkg:nuget/Havit.Blazor.Components.Web.Bootstrap@4.32.1
 - pkg:nuget/Havit.Blazor.Components.Web.Bootstrap@4.4.0
 - pkg:nuget/Havit.Blazor.Components.Web.Bootstrap@4.4.0-pre1
 - pkg:nuget/Havit.Blazor.Components.Web.Bootstrap@4.4.0-pre2
