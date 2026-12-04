@@ -1,6 +1,9 @@
 - pkg:nuget/Soenneker.N8n.HttpClients@11.0.207
 - pkg:nuget/Soenneker.N8n.HttpClients@11.0.210
 - pkg:nuget/Soenneker.N8n.HttpClients@11.0.213
+- pkg:nuget/Soenneker.N8n.HttpClients@11.0.221
+- pkg:nuget/Soenneker.N8n.HttpClients@11.0.224
+- pkg:nuget/Soenneker.N8n.HttpClients@11.0.226
 - pkg:nuget/Soenneker.N8n.HttpClients@4.0.102
 - pkg:nuget/Soenneker.N8n.HttpClients@4.0.115
 - pkg:nuget/Soenneker.N8n.HttpClients@4.0.125
