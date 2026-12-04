@@ -115,6 +115,7 @@
 - pkg:nuget/ActualLab.Fusion.Blazor@16.0.52
 - pkg:nuget/ActualLab.Fusion.Blazor@16.1.1
 - pkg:nuget/ActualLab.Fusion.Blazor@16.1.13
+- pkg:nuget/ActualLab.Fusion.Blazor@16.1.30
 - pkg:nuget/ActualLab.Fusion.Blazor@16.1.8
 - pkg:nuget/ActualLab.Fusion.Blazor@7.0.10
 - pkg:nuget/ActualLab.Fusion.Blazor@7.0.12
