@@ -8,3 +8,5 @@
 - pkg:nuget/RandomNameGeneratorLibrary@1.2.0
 - pkg:nuget/RandomNameGeneratorLibrary@1.2.1
 - pkg:nuget/RandomNameGeneratorLibrary@1.2.2
+- pkg:nuget/RandomNameGeneratorLibrary@2.0.0
+- pkg:nuget/RandomNameGeneratorLibrary@2.0.1
