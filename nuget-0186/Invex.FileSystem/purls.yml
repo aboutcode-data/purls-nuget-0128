@@ -11,3 +11,4 @@
 - pkg:nuget/Invex.FileSystem@2.4.0
 - pkg:nuget/Invex.FileSystem@2.4.0-beta.feature-cld-net11-target.3
 - pkg:nuget/Invex.FileSystem@2.4.0-rc.4
+- pkg:nuget/Invex.FileSystem@2.5.0-rc.10
