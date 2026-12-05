@@ -4,6 +4,11 @@
 - pkg:nuget/OBaseAudio@26.10.31
 - pkg:nuget/OBaseAudio@26.10.35
 - pkg:nuget/OBaseAudio@26.11.1
+- pkg:nuget/OBaseAudio@26.11.16
+- pkg:nuget/OBaseAudio@26.11.19
+- pkg:nuget/OBaseAudio@26.11.20
+- pkg:nuget/OBaseAudio@26.11.30
+- pkg:nuget/OBaseAudio@26.12.1
 - pkg:nuget/OBaseAudio@26.9.11
 - pkg:nuget/OBaseAudio@26.9.21
 - pkg:nuget/OBaseAudio@26.9.29
