@@ -4,6 +4,8 @@
 - pkg:nuget/Soenneker.Twilio.HttpClients@11.0.155
 - pkg:nuget/Soenneker.Twilio.HttpClients@11.0.164
 - pkg:nuget/Soenneker.Twilio.HttpClients@11.0.174
+- pkg:nuget/Soenneker.Twilio.HttpClients@11.0.179
+- pkg:nuget/Soenneker.Twilio.HttpClients@11.0.188
 - pkg:nuget/Soenneker.Twilio.HttpClients@4.0.1
 - pkg:nuget/Soenneker.Twilio.HttpClients@4.0.105
 - pkg:nuget/Soenneker.Twilio.HttpClients@4.0.110
