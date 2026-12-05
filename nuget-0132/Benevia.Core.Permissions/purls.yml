@@ -104,6 +104,8 @@
 - pkg:nuget/Benevia.Core.Permissions@0.10.5-ci.814
 - pkg:nuget/Benevia.Core.Permissions@0.10.5-ci.815
 - pkg:nuget/Benevia.Core.Permissions@0.10.5-ci.816
+- pkg:nuget/Benevia.Core.Permissions@0.10.5-ci.821
+- pkg:nuget/Benevia.Core.Permissions@0.10.5-ci.825
 - pkg:nuget/Benevia.Core.Permissions@0.8.7-ci.42
 - pkg:nuget/Benevia.Core.Permissions@0.9.11
 - pkg:nuget/Benevia.Core.Permissions@0.9.13-ci.69
