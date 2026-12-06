@@ -626,6 +626,10 @@
 - pkg:nuget/Credfeto.Services.Startup@1.1.177.2396-main
 - pkg:nuget/Credfeto.Services.Startup@1.1.178.2412-main
 - pkg:nuget/Credfeto.Services.Startup@1.1.178.2413-main
+- pkg:nuget/Credfeto.Services.Startup@1.1.178.2426-main
+- pkg:nuget/Credfeto.Services.Startup@1.1.178.2427-main
+- pkg:nuget/Credfeto.Services.Startup@1.1.178.2433-main
+- pkg:nuget/Credfeto.Services.Startup@1.1.178.2434-main
 - pkg:nuget/Credfeto.Services.Startup@1.1.18.211-main
 - pkg:nuget/Credfeto.Services.Startup@1.1.18.212-main
 - pkg:nuget/Credfeto.Services.Startup@1.1.18.213-main
