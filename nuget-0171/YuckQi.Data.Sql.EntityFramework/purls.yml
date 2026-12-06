@@ -13,6 +13,7 @@
 - pkg:nuget/YuckQi.Data.Sql.EntityFramework@1.5.1
 - pkg:nuget/YuckQi.Data.Sql.EntityFramework@1.5.2
 - pkg:nuget/YuckQi.Data.Sql.EntityFramework@1.5.3
+- pkg:nuget/YuckQi.Data.Sql.EntityFramework@10.5.1
 - pkg:nuget/YuckQi.Data.Sql.EntityFramework@2.0.0
 - pkg:nuget/YuckQi.Data.Sql.EntityFramework@2.1.0
 - pkg:nuget/YuckQi.Data.Sql.EntityFramework@2.1.1
