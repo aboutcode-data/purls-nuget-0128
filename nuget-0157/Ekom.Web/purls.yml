@@ -757,4 +757,5 @@
 - pkg:nuget/Ekom.Web@1.1.4
 - pkg:nuget/Ekom.Web@1.1.5
 - pkg:nuget/Ekom.Web@1.4.16
+- pkg:nuget/Ekom.Web@1.4.18
 - pkg:nuget/Ekom.Web@1.4.5
