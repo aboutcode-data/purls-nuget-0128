@@ -96,6 +96,8 @@
 - pkg:nuget/Siemens.Simatic.S7.Webserver.API@3.2.7
 - pkg:nuget/Siemens.Simatic.S7.Webserver.API@3.2.8
 - pkg:nuget/Siemens.Simatic.S7.Webserver.API@3.2.9
+- pkg:nuget/Siemens.Simatic.S7.Webserver.API@3.3.106
+- pkg:nuget/Siemens.Simatic.S7.Webserver.API@3.3.110
 - pkg:nuget/Siemens.Simatic.S7.Webserver.API@3.3.14
 - pkg:nuget/Siemens.Simatic.S7.Webserver.API@3.3.23
 - pkg:nuget/Siemens.Simatic.S7.Webserver.API@3.3.29
