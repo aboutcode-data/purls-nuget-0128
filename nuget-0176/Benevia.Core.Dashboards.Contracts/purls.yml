@@ -44,3 +44,5 @@
 - pkg:nuget/Benevia.Core.Dashboards.Contracts@0.10.5-ci.817
 - pkg:nuget/Benevia.Core.Dashboards.Contracts@0.10.5-ci.821
 - pkg:nuget/Benevia.Core.Dashboards.Contracts@0.10.5-ci.825
+- pkg:nuget/Benevia.Core.Dashboards.Contracts@0.10.5-ci.828
+- pkg:nuget/Benevia.Core.Dashboards.Contracts@0.10.5-ci.830
