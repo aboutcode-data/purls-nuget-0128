@@ -1,5 +1,6 @@
 - pkg:nuget/MO.Shared.OneAccountClient@10.2.8
 - pkg:nuget/MO.Shared.OneAccountClient@10.2.9
+- pkg:nuget/MO.Shared.OneAccountClient@10.3.0
 - pkg:nuget/MO.Shared.OneAccountClient@2.2.0
 - pkg:nuget/MO.Shared.OneAccountClient@2.2.1
 - pkg:nuget/MO.Shared.OneAccountClient@2.2.10
