@@ -7,6 +7,7 @@
 - pkg:nuget/Soenneker.Messages.Email@11.0.502
 - pkg:nuget/Soenneker.Messages.Email@11.0.505
 - pkg:nuget/Soenneker.Messages.Email@11.0.511
+- pkg:nuget/Soenneker.Messages.Email@11.0.516
 - pkg:nuget/Soenneker.Messages.Email@3.0.1
 - pkg:nuget/Soenneker.Messages.Email@3.0.10
 - pkg:nuget/Soenneker.Messages.Email@3.0.100
