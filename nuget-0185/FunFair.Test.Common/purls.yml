@@ -2516,3 +2516,4 @@
 - pkg:nuget/FunFair.Test.Common@6.4.8.2999-main
 - pkg:nuget/FunFair.Test.Common@6.4.8.3003-nested-scope-st
 - pkg:nuget/FunFair.Test.Common@6.4.8.3004-nested-scope-st
+- pkg:nuget/FunFair.Test.Common@6.4.8.3096-pull-572-merge
