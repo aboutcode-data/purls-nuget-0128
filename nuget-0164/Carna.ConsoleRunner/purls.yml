@@ -17,3 +17,4 @@
 - pkg:nuget/Carna.ConsoleRunner@2.1.0
 - pkg:nuget/Carna.ConsoleRunner@2.1.1
 - pkg:nuget/Carna.ConsoleRunner@3.0.0
+- pkg:nuget/Carna.ConsoleRunner@4.0.0
