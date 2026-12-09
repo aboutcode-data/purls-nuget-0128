@@ -84,5 +84,6 @@
 - pkg:nuget/Packata.Provisioners@1.48.0
 - pkg:nuget/Packata.Provisioners@1.54.0
 - pkg:nuget/Packata.Provisioners@1.58.0
+- pkg:nuget/Packata.Provisioners@1.59.0
 - pkg:nuget/Packata.Provisioners@1.6.0
 - pkg:nuget/Packata.Provisioners@1.7.0
