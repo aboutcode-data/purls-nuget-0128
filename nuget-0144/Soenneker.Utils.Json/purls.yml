@@ -292,6 +292,7 @@
 - pkg:nuget/Soenneker.Utils.Json@11.0.2817
 - pkg:nuget/Soenneker.Utils.Json@11.0.2825
 - pkg:nuget/Soenneker.Utils.Json@11.0.2830
+- pkg:nuget/Soenneker.Utils.Json@11.0.2833
 - pkg:nuget/Soenneker.Utils.Json@2.0.282
 - pkg:nuget/Soenneker.Utils.Json@2.0.283
 - pkg:nuget/Soenneker.Utils.Json@2.0.284
