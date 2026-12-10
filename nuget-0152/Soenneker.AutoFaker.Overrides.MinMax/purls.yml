@@ -1,3 +1,4 @@
+- pkg:nuget/Soenneker.AutoFaker.Overrides.MinMax@11.0.1004
 - pkg:nuget/Soenneker.AutoFaker.Overrides.MinMax@11.0.958
 - pkg:nuget/Soenneker.AutoFaker.Overrides.MinMax@11.0.960
 - pkg:nuget/Soenneker.AutoFaker.Overrides.MinMax@11.0.963
