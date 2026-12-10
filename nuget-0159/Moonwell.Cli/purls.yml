@@ -16,5 +16,6 @@
 - pkg:nuget/Moonwell.Cli@0.3.0-preview.1
 - pkg:nuget/Moonwell.Cli@0.3.1
 - pkg:nuget/Moonwell.Cli@0.3.2
+- pkg:nuget/Moonwell.Cli@0.31.0
 - pkg:nuget/Moonwell.Cli@0.4.1
 - pkg:nuget/Moonwell.Cli@0.6.0
