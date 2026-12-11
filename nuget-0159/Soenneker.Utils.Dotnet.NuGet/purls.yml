@@ -11,6 +11,7 @@
 - pkg:nuget/Soenneker.Utils.Dotnet.NuGet@11.0.2204
 - pkg:nuget/Soenneker.Utils.Dotnet.NuGet@11.0.2207
 - pkg:nuget/Soenneker.Utils.Dotnet.NuGet@11.0.2215
+- pkg:nuget/Soenneker.Utils.Dotnet.NuGet@11.0.2219
 - pkg:nuget/Soenneker.Utils.Dotnet.NuGet@2.1.1
 - pkg:nuget/Soenneker.Utils.Dotnet.NuGet@2.1.10
 - pkg:nuget/Soenneker.Utils.Dotnet.NuGet@2.1.100
