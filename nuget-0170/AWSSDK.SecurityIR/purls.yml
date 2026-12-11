@@ -216,3 +216,4 @@
 - pkg:nuget/AWSSDK.SecurityIR@4.0.6.17
 - pkg:nuget/AWSSDK.SecurityIR@4.0.7.10
 - pkg:nuget/AWSSDK.SecurityIR@4.0.7.5
+- pkg:nuget/AWSSDK.SecurityIR@4.1.1.1
