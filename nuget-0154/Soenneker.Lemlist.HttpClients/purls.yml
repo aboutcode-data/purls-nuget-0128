@@ -6,6 +6,10 @@
 - pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.122
 - pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.123
 - pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.129
+- pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.132
+- pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.136
+- pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.138
+- pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.139
 - pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.89
 - pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.92
 - pkg:nuget/Soenneker.Lemlist.HttpClients@11.0.95
