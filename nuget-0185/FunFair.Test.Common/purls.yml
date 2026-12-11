@@ -2518,3 +2518,6 @@
 - pkg:nuget/FunFair.Test.Common@6.4.8.3004-nested-scope-st
 - pkg:nuget/FunFair.Test.Common@6.4.8.3096-pull-572-merge
 - pkg:nuget/FunFair.Test.Common@6.4.8.3098-main
+- pkg:nuget/FunFair.Test.Common@6.4.8.3104-main
+- pkg:nuget/FunFair.Test.Common@6.4.8.3105-lazy-logging-te
+- pkg:nuget/FunFair.Test.Common@6.4.8.3124-pull-575-merge
