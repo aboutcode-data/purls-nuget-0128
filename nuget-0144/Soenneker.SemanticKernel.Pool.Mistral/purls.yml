@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Mistral@11.0.507
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Mistral@11.0.511
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Mistral@11.0.515
+- pkg:nuget/Soenneker.SemanticKernel.Pool.Mistral@11.0.517
+- pkg:nuget/Soenneker.SemanticKernel.Pool.Mistral@11.0.518
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Mistral@3.0.1
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Mistral@3.0.10
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Mistral@3.0.11
