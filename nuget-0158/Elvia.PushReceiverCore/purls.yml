@@ -14,3 +14,4 @@
 - pkg:nuget/Elvia.PushReceiverCore@3.1.3
 - pkg:nuget/Elvia.PushReceiverCore@3.2.0
 - pkg:nuget/Elvia.PushReceiverCore@4.0.0
+- pkg:nuget/Elvia.PushReceiverCore@8.0.0
