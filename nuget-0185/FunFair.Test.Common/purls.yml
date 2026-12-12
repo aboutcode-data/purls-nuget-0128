@@ -2521,3 +2521,8 @@
 - pkg:nuget/FunFair.Test.Common@6.4.8.3104-main
 - pkg:nuget/FunFair.Test.Common@6.4.8.3105-lazy-logging-te
 - pkg:nuget/FunFair.Test.Common@6.4.8.3124-pull-575-merge
+- pkg:nuget/FunFair.Test.Common@6.4.8.3127-main
+- pkg:nuget/FunFair.Test.Common@6.4.8.3128-test-assembly-g
+- pkg:nuget/FunFair.Test.Common@6.4.8.3129-main
+- pkg:nuget/FunFair.Test.Common@6.4.8.3130-test-assembly-g
+- pkg:nuget/FunFair.Test.Common@6.4.8.3136-main
