@@ -292,6 +292,9 @@
 - pkg:nuget/Cratis.Chronicle.Contracts@19.230.0
 - pkg:nuget/Cratis.Chronicle.Contracts@19.234.0
 - pkg:nuget/Cratis.Chronicle.Contracts@19.236.2
+- pkg:nuget/Cratis.Chronicle.Contracts@19.237.0
+- pkg:nuget/Cratis.Chronicle.Contracts@19.237.1
+- pkg:nuget/Cratis.Chronicle.Contracts@19.237.2
 - pkg:nuget/Cratis.Chronicle.Contracts@19.24.1
 - pkg:nuget/Cratis.Chronicle.Contracts@19.29.3
 - pkg:nuget/Cratis.Chronicle.Contracts@19.34.2
