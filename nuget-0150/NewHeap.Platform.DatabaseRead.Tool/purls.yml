@@ -8,6 +8,7 @@
 - pkg:nuget/NewHeap.Platform.DatabaseRead.Tool@4.0.0
 - pkg:nuget/NewHeap.Platform.DatabaseRead.Tool@4.1.0
 - pkg:nuget/NewHeap.Platform.DatabaseRead.Tool@4.3.1
+- pkg:nuget/NewHeap.Platform.DatabaseRead.Tool@41.1.0
 - pkg:nuget/NewHeap.Platform.DatabaseRead.Tool@7.0.0
 - pkg:nuget/NewHeap.Platform.DatabaseRead.Tool@7.1.0
 - pkg:nuget/NewHeap.Platform.DatabaseRead.Tool@7.2.0
