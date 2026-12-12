@@ -309,6 +309,8 @@
 - pkg:nuget/Xamarin.DocumentReader.Core.FullAuthRFID.iOS@9.11.4119-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.FullAuthRFID.iOS@9.12.4194-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.FullAuthRFID.iOS@9.12.4208-nightly
+- pkg:nuget/Xamarin.DocumentReader.Core.FullAuthRFID.iOS@9.12.4209-nightly
+- pkg:nuget/Xamarin.DocumentReader.Core.FullAuthRFID.iOS@9.12.4210-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.FullAuthRFID.iOS@9.2.1639-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.FullAuthRFID.iOS@9.2.1786-nightly
 - pkg:nuget/Xamarin.DocumentReader.Core.FullAuthRFID.iOS@9.3.1949-nightly
