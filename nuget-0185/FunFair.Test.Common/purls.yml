@@ -2526,3 +2526,5 @@
 - pkg:nuget/FunFair.Test.Common@6.4.8.3129-main
 - pkg:nuget/FunFair.Test.Common@6.4.8.3130-test-assembly-g
 - pkg:nuget/FunFair.Test.Common@6.4.8.3136-main
+- pkg:nuget/FunFair.Test.Common@6.4.9.3160-fake-handler-co
+- pkg:nuget/FunFair.Test.Common@6.4.9.3161-fake-handler-co
