@@ -7,3 +7,5 @@
 - pkg:nuget/EraTech.NotificationManagement.HttpApi@2.2.45
 - pkg:nuget/EraTech.NotificationManagement.HttpApi@2.2.6
 - pkg:nuget/EraTech.NotificationManagement.HttpApi@2.3.0
+- pkg:nuget/EraTech.NotificationManagement.HttpApi@2.4.1
+- pkg:nuget/EraTech.NotificationManagement.HttpApi@2.4.2
