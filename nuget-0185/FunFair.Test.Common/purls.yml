@@ -2528,3 +2528,9 @@
 - pkg:nuget/FunFair.Test.Common@6.4.8.3136-main
 - pkg:nuget/FunFair.Test.Common@6.4.9.3160-fake-handler-co
 - pkg:nuget/FunFair.Test.Common@6.4.9.3161-fake-handler-co
+- pkg:nuget/FunFair.Test.Common@6.4.9.3176-main
+- pkg:nuget/FunFair.Test.Common@6.4.9.3177-hoist-test-allo
+- pkg:nuget/FunFair.Test.Common@6.4.9.3184-dedupe-logging
+- pkg:nuget/FunFair.Test.Common@6.4.9.3185-main
+- pkg:nuget/FunFair.Test.Common@6.4.9.3186-dedupe-logging
+- pkg:nuget/FunFair.Test.Common@6.4.9.3187-main
