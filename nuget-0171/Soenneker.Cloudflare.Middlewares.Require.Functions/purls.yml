@@ -14,6 +14,9 @@
 - pkg:nuget/Soenneker.Cloudflare.Middlewares.Require.Functions@11.0.514
 - pkg:nuget/Soenneker.Cloudflare.Middlewares.Require.Functions@11.0.525
 - pkg:nuget/Soenneker.Cloudflare.Middlewares.Require.Functions@11.0.526
+- pkg:nuget/Soenneker.Cloudflare.Middlewares.Require.Functions@11.0.531
+- pkg:nuget/Soenneker.Cloudflare.Middlewares.Require.Functions@11.0.532
+- pkg:nuget/Soenneker.Cloudflare.Middlewares.Require.Functions@11.0.534
 - pkg:nuget/Soenneker.Cloudflare.Middlewares.Require.Functions@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Middlewares.Require.Functions@3.0.11
 - pkg:nuget/Soenneker.Cloudflare.Middlewares.Require.Functions@3.0.12
