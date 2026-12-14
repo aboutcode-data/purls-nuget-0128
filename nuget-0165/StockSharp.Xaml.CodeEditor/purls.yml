@@ -98,3 +98,5 @@
 - pkg:nuget/StockSharp.Xaml.CodeEditor@5.0.231
 - pkg:nuget/StockSharp.Xaml.CodeEditor@5.0.237
 - pkg:nuget/StockSharp.Xaml.CodeEditor@5.0.239
+- pkg:nuget/StockSharp.Xaml.CodeEditor@5.0.242
+- pkg:nuget/StockSharp.Xaml.CodeEditor@5.0.243
