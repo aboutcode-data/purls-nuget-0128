@@ -10,6 +10,11 @@
 - pkg:nuget/Soenneker.Figma.HttpClients@11.0.130
 - pkg:nuget/Soenneker.Figma.HttpClients@11.0.134
 - pkg:nuget/Soenneker.Figma.HttpClients@11.0.137
+- pkg:nuget/Soenneker.Figma.HttpClients@11.0.141
+- pkg:nuget/Soenneker.Figma.HttpClients@11.0.142
+- pkg:nuget/Soenneker.Figma.HttpClients@11.0.143
+- pkg:nuget/Soenneker.Figma.HttpClients@11.0.145
+- pkg:nuget/Soenneker.Figma.HttpClients@11.0.150
 - pkg:nuget/Soenneker.Figma.HttpClients@11.0.89
 - pkg:nuget/Soenneker.Figma.HttpClients@11.0.93
 - pkg:nuget/Soenneker.Figma.HttpClients@4.0.29
