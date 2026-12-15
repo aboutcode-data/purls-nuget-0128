@@ -20,3 +20,4 @@
 - pkg:nuget/kokos-me-dotnet-evodoc-proxy.SDK@1.5.1-dev-0
 - pkg:nuget/kokos-me-dotnet-evodoc-proxy.SDK@1.5.2-dev-2
 - pkg:nuget/kokos-me-dotnet-evodoc-proxy.SDK@1.5.2-feature.feat-694-usercode-history.695
+- pkg:nuget/kokos-me-dotnet-evodoc-proxy.SDK@1.6.0-dev-3
