@@ -1173,5 +1173,6 @@
 - pkg:nuget/Furion@6.0.0-preview.11
 - pkg:nuget/Furion@6.0.0-preview.15
 - pkg:nuget/Furion@6.0.0-preview.16
+- pkg:nuget/Furion@6.0.0-preview.18
 - pkg:nuget/Furion@6.0.0-preview.2
 - pkg:nuget/Furion@6.0.0-preview.3
