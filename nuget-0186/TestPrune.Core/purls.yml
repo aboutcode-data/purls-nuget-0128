@@ -10,6 +10,7 @@
 - pkg:nuget/TestPrune.Core@13.3.3
 - pkg:nuget/TestPrune.Core@16.1.0
 - pkg:nuget/TestPrune.Core@16.2.0
+- pkg:nuget/TestPrune.Core@17.2.0
 - pkg:nuget/TestPrune.Core@4.0.2
 - pkg:nuget/TestPrune.Core@4.1.0
 - pkg:nuget/TestPrune.Core@4.2.2
