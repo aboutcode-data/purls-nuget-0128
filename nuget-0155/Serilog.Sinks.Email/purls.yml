@@ -126,3 +126,4 @@
 - pkg:nuget/Serilog.Sinks.Email@4.1.0
 - pkg:nuget/Serilog.Sinks.Email@4.1.0-dev-02301
 - pkg:nuget/Serilog.Sinks.Email@4.1.0-dev-02303
+- pkg:nuget/Serilog.Sinks.Email@5.0.1-dev-02524
