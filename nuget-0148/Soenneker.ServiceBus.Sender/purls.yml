@@ -239,6 +239,7 @@
 - pkg:nuget/Soenneker.ServiceBus.Sender@11.0.2634
 - pkg:nuget/Soenneker.ServiceBus.Sender@11.0.2641
 - pkg:nuget/Soenneker.ServiceBus.Sender@11.0.2651
+- pkg:nuget/Soenneker.ServiceBus.Sender@11.0.2655
 - pkg:nuget/Soenneker.ServiceBus.Sender@2.0.1
 - pkg:nuget/Soenneker.ServiceBus.Sender@2.0.2
 - pkg:nuget/Soenneker.ServiceBus.Sender@2.0.231
