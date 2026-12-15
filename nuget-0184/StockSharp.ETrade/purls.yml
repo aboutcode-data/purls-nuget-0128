@@ -35,6 +35,7 @@
 - pkg:nuget/StockSharp.ETrade@5.0.13
 - pkg:nuget/StockSharp.ETrade@5.0.14
 - pkg:nuget/StockSharp.ETrade@5.0.147
+- pkg:nuget/StockSharp.ETrade@5.0.149
 - pkg:nuget/StockSharp.ETrade@5.0.15
 - pkg:nuget/StockSharp.ETrade@5.0.16
 - pkg:nuget/StockSharp.ETrade@5.0.17
