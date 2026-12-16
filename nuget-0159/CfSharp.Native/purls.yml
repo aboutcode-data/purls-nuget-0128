@@ -1,3 +1,4 @@
 - pkg:nuget/CfSharp.Native@0.1.0-preview.12
 - pkg:nuget/CfSharp.Native@0.1.0-preview.2
 - pkg:nuget/CfSharp.Native@0.1.0-preview.7
+- pkg:nuget/CfSharp.Native@1.0.0
