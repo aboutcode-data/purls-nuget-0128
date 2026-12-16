@@ -67,6 +67,7 @@
 - pkg:nuget/QuantConnect.IBAutomater@2.0.0
 - pkg:nuget/QuantConnect.IBAutomater@2.0.1
 - pkg:nuget/QuantConnect.IBAutomater@2.0.10
+- pkg:nuget/QuantConnect.IBAutomater@2.0.100
 - pkg:nuget/QuantConnect.IBAutomater@2.0.11
 - pkg:nuget/QuantConnect.IBAutomater@2.0.12
 - pkg:nuget/QuantConnect.IBAutomater@2.0.13
