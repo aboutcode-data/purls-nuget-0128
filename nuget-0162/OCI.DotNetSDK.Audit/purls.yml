@@ -61,6 +61,7 @@
 - pkg:nuget/OCI.DotNetSDK.Audit@15.0.0
 - pkg:nuget/OCI.DotNetSDK.Audit@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Audit@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Audit@156.0.0
 - pkg:nuget/OCI.DotNetSDK.Audit@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Audit@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Audit@17.1.0
