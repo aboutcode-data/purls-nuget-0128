@@ -1,1 +1,2 @@
 - pkg:nuget/eQuantic.Core.Data.MySql@6.2.0
+- pkg:nuget/eQuantic.Core.Data.MySql@7.3.0

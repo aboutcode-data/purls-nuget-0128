@@ -16,3 +16,4 @@
 - pkg:nuget/eQuantic.Core.Data.MongoDb@1.1.0-beta7
 - pkg:nuget/eQuantic.Core.Data.MongoDb@1.1.1
 - pkg:nuget/eQuantic.Core.Data.MongoDb@6.2.0
+- pkg:nuget/eQuantic.Core.Data.MongoDb@7.3.0
