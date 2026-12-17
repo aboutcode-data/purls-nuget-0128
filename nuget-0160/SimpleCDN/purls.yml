@@ -24,4 +24,5 @@
 - pkg:nuget/SimpleCDN@1.0.5
 - pkg:nuget/SimpleCDN@1.1.0
 - pkg:nuget/SimpleCDN@1.1.0-pre2
+- pkg:nuget/SimpleCDN@2.0.0
 - pkg:nuget/SimpleCDN@8.0.0-nugettest
