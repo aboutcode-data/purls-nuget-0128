@@ -8,6 +8,7 @@
 - pkg:nuget/Tharga.Team.MongoDB@3.5.4
 - pkg:nuget/Tharga.Team.MongoDB@4.13.0
 - pkg:nuget/Tharga.Team.MongoDB@4.14.0
+- pkg:nuget/Tharga.Team.MongoDB@4.22.0
 - pkg:nuget/Tharga.Team.MongoDB@4.6.3
 - pkg:nuget/Tharga.Team.MongoDB@4.6.4
 - pkg:nuget/Tharga.Team.MongoDB@4.6.6
