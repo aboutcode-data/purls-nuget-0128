@@ -30,6 +30,9 @@
 - pkg:nuget/Soenneker.Cloudflare.R2@11.0.248
 - pkg:nuget/Soenneker.Cloudflare.R2@11.0.257
 - pkg:nuget/Soenneker.Cloudflare.R2@11.0.260
+- pkg:nuget/Soenneker.Cloudflare.R2@11.0.263
+- pkg:nuget/Soenneker.Cloudflare.R2@11.0.264
+- pkg:nuget/Soenneker.Cloudflare.R2@11.0.267
 - pkg:nuget/Soenneker.Cloudflare.R2@4.0.10
 - pkg:nuget/Soenneker.Cloudflare.R2@4.0.16
 - pkg:nuget/Soenneker.Cloudflare.R2@4.0.20
