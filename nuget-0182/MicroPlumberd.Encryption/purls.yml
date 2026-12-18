@@ -53,3 +53,4 @@
 - pkg:nuget/MicroPlumberd.Encryption@1.5.0
 - pkg:nuget/MicroPlumberd.Encryption@1.7.1
 - pkg:nuget/MicroPlumberd.Encryption@1.7.2
+- pkg:nuget/MicroPlumberd.Encryption@1.7.6
