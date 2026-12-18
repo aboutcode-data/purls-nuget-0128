@@ -267,3 +267,4 @@
 - pkg:nuget/PepperDash.Essentials.Plugin.CiscoRoomOsCodec@3.0.0-fix-194-coalesce-sync-steps.4
 - pkg:nuget/PepperDash.Essentials.Plugin.CiscoRoomOsCodec@3.0.0-fix-40-presentation-mode-feedback.1
 - pkg:nuget/PepperDash.Essentials.Plugin.CiscoRoomOsCodec@3.0.0-fix-navigator-online-status.1
+- pkg:nuget/PepperDash.Essentials.Plugin.CiscoRoomOsCodec@3.0.0-integration-presentation-source-panel-save.1
