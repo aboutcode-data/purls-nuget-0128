@@ -18,3 +18,5 @@
 - pkg:nuget/IronHive.Host@0.64.0
 - pkg:nuget/IronHive.Host@0.74.0
 - pkg:nuget/IronHive.Host@0.91.0
+- pkg:nuget/IronHive.Host@0.93.0
+- pkg:nuget/IronHive.Host@0.94.0
