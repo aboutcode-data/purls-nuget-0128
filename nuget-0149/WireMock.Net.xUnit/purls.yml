@@ -128,3 +128,4 @@
 - pkg:nuget/WireMock.Net.xUnit@2.20.0
 - pkg:nuget/WireMock.Net.xUnit@2.21.0
 - pkg:nuget/WireMock.Net.xUnit@2.31.0
+- pkg:nuget/WireMock.Net.xUnit@2.37.0
