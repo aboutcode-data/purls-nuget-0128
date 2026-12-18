@@ -42,6 +42,7 @@
 - pkg:nuget/Contensive.DbModels@25.4.4.1
 - pkg:nuget/Contensive.DbModels@25.7.18.3
 - pkg:nuget/Contensive.DbModels@25.7.21.3
+- pkg:nuget/Contensive.DbModels@26.12.17.29946
 - pkg:nuget/Contensive.DbModels@5.1.190925.1
 - pkg:nuget/Contensive.DbModels@5.1.191004.2
 - pkg:nuget/Contensive.DbModels@5.1.191020.22
