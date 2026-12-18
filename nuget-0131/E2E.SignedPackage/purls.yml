@@ -1685,6 +1685,7 @@
 - pkg:nuget/E2E.SignedPackage@2026.12.16-v0141190621583
 - pkg:nuget/E2E.SignedPackage@2026.12.17-v1826159402115
 - pkg:nuget/E2E.SignedPackage@2026.12.17-v1828289518395
+- pkg:nuget/E2E.SignedPackage@2026.12.17-v2108035549757
 - pkg:nuget/E2E.SignedPackage@2026.12.2-v2204013136995
 - pkg:nuget/E2E.SignedPackage@2026.2.24-v2300542288061
 - pkg:nuget/E2E.SignedPackage@2026.5.12-v1934153458506
