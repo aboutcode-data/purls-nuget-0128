@@ -51,6 +51,7 @@
 - pkg:nuget/Soenneker.Flywheel.Memory@11.0.751
 - pkg:nuget/Soenneker.Flywheel.Memory@11.0.752
 - pkg:nuget/Soenneker.Flywheel.Memory@11.0.756
+- pkg:nuget/Soenneker.Flywheel.Memory@11.0.760
 - pkg:nuget/Soenneker.Flywheel.Memory@5.0.103
 - pkg:nuget/Soenneker.Flywheel.Memory@5.0.106
 - pkg:nuget/Soenneker.Flywheel.Memory@5.0.114
