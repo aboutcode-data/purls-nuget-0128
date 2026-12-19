@@ -7,3 +7,4 @@
 - pkg:nuget/E.DataLinq.Web.Api.Client@8.25.5001
 - pkg:nuget/E.DataLinq.Web.Api.Client@8.26.1402
 - pkg:nuget/E.DataLinq.Web.Api.Client@8.26.5102
+- pkg:nuget/E.DataLinq.Web.Api.Client@9.26.5102
