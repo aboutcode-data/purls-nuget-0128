@@ -1353,3 +1353,4 @@
 - pkg:nuget/StrawberryShake.Tools@16.8.0-p.4
 - pkg:nuget/StrawberryShake.Tools@16.8.0-p.8
 - pkg:nuget/StrawberryShake.Tools@16.8.0-p.9
+- pkg:nuget/StrawberryShake.Tools@16.8.3
