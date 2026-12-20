@@ -1,5 +1,12 @@
 - pkg:nuget/Soenneker.OpenApi.Converter@11.0.128
 - pkg:nuget/Soenneker.OpenApi.Converter@11.0.133
+- pkg:nuget/Soenneker.OpenApi.Converter@11.0.146
+- pkg:nuget/Soenneker.OpenApi.Converter@11.0.152
+- pkg:nuget/Soenneker.OpenApi.Converter@11.0.158
+- pkg:nuget/Soenneker.OpenApi.Converter@11.0.164
+- pkg:nuget/Soenneker.OpenApi.Converter@11.0.169
+- pkg:nuget/Soenneker.OpenApi.Converter@11.0.173
+- pkg:nuget/Soenneker.OpenApi.Converter@11.0.180
 - pkg:nuget/Soenneker.OpenApi.Converter@4.0.1
 - pkg:nuget/Soenneker.OpenApi.Converter@4.0.101
 - pkg:nuget/Soenneker.OpenApi.Converter@4.0.106
