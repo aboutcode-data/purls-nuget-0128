@@ -1167,6 +1167,8 @@
 - pkg:nuget/Credfeto.Package@1.10.220.3035-main
 - pkg:nuget/Credfeto.Package@1.10.220.3046-main
 - pkg:nuget/Credfeto.Package@1.10.220.3047-main
+- pkg:nuget/Credfeto.Package@1.10.220.3049-main
+- pkg:nuget/Credfeto.Package@1.10.220.3050-main
 - pkg:nuget/Credfeto.Package@1.10.23.38-main
 - pkg:nuget/Credfeto.Package@1.10.23.39-main
 - pkg:nuget/Credfeto.Package@1.10.23.40-main
