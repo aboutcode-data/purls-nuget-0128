@@ -282,3 +282,4 @@
 - pkg:nuget/Lib9c.Renderers@1.40.0-dev.18f252bb345a3808b850103b70cb2843cf0d2a0d
 - pkg:nuget/Lib9c.Renderers@1.40.0-dev.4a456564ff8ae5cf8471ef3311351393c7762513
 - pkg:nuget/Lib9c.Renderers@1.40.0-dev.587a13508b06ad9ea93ac7c76be340f15a41365e
+- pkg:nuget/Lib9c.Renderers@1.40.3-dev.51e75971e91b6cfd713b0d454057445768acb1be
