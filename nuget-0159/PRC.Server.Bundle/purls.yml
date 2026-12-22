@@ -2,3 +2,4 @@
 - pkg:nuget/PRC.Server.Bundle@1.745.0-rc.4
 - pkg:nuget/PRC.Server.Bundle@1.793.0
 - pkg:nuget/PRC.Server.Bundle@1.817.0
+- pkg:nuget/PRC.Server.Bundle@1.825.0
