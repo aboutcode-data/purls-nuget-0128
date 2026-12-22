@@ -137,6 +137,7 @@
 - pkg:nuget/DTOMaker.CLI@2.2.16
 - pkg:nuget/DTOMaker.CLI@2.3.10
 - pkg:nuget/DTOMaker.CLI@2.3.7
+- pkg:nuget/DTOMaker.CLI@3.0.129-dev
 - pkg:nuget/DTOMaker.CLI@3.0.42-dev
 - pkg:nuget/DTOMaker.CLI@3.0.46-dev
 - pkg:nuget/DTOMaker.CLI@3.0.53-dev
