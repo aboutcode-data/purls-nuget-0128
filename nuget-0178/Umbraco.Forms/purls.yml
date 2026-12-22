@@ -162,6 +162,7 @@
 - pkg:nuget/Umbraco.Forms@18.1.0-rc
 - pkg:nuget/Umbraco.Forms@18.2.1
 - pkg:nuget/Umbraco.Forms@18.3.0-rc
+- pkg:nuget/Umbraco.Forms@18.4.0
 - pkg:nuget/Umbraco.Forms@4.0.0
 - pkg:nuget/Umbraco.Forms@9.0.0
 - pkg:nuget/Umbraco.Forms@9.0.0-beta002
