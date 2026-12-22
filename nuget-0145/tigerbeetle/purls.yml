@@ -274,5 +274,6 @@
 - pkg:nuget/tigerbeetle@0.17.3
 - pkg:nuget/tigerbeetle@0.17.5
 - pkg:nuget/tigerbeetle@0.17.7
+- pkg:nuget/tigerbeetle@0.18.2
 - pkg:nuget/tigerbeetle@0.9.144
 - pkg:nuget/tigerbeetle@1.0.0
