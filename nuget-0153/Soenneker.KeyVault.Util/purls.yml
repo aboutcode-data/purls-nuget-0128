@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.KeyVault.Util@11.0.544
 - pkg:nuget/Soenneker.KeyVault.Util@11.0.558
 - pkg:nuget/Soenneker.KeyVault.Util@11.0.562
+- pkg:nuget/Soenneker.KeyVault.Util@11.0.576
 - pkg:nuget/Soenneker.KeyVault.Util@3.0.10
 - pkg:nuget/Soenneker.KeyVault.Util@3.0.100
 - pkg:nuget/Soenneker.KeyVault.Util@3.0.101
