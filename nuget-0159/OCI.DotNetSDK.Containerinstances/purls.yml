@@ -50,6 +50,7 @@
 - pkg:nuget/OCI.DotNetSDK.Containerinstances@149.0.0
 - pkg:nuget/OCI.DotNetSDK.Containerinstances@150.0.0
 - pkg:nuget/OCI.DotNetSDK.Containerinstances@151.0.0
+- pkg:nuget/OCI.DotNetSDK.Containerinstances@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Containerinstances@50.0.0
 - pkg:nuget/OCI.DotNetSDK.Containerinstances@51.0.0
 - pkg:nuget/OCI.DotNetSDK.Containerinstances@51.1.0
