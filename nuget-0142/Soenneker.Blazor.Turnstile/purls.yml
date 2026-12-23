@@ -33,6 +33,7 @@
 - pkg:nuget/Soenneker.Blazor.Turnstile@11.0.3190
 - pkg:nuget/Soenneker.Blazor.Turnstile@11.0.3192
 - pkg:nuget/Soenneker.Blazor.Turnstile@11.0.3196
+- pkg:nuget/Soenneker.Blazor.Turnstile@11.0.3199
 - pkg:nuget/Soenneker.Blazor.Turnstile@2.1.10
 - pkg:nuget/Soenneker.Blazor.Turnstile@2.1.100
 - pkg:nuget/Soenneker.Blazor.Turnstile@2.1.101
