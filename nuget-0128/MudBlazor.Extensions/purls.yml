@@ -683,6 +683,10 @@
 - pkg:nuget/MudBlazor.Extensions@9.14.6-prev-2612140852
 - pkg:nuget/MudBlazor.Extensions@9.15.2-prev-2612221326
 - pkg:nuget/MudBlazor.Extensions@9.15.2-prev-2612221329-chore-nextended-10178
+- pkg:nuget/MudBlazor.Extensions@9.16.0-prev-2612231229
+- pkg:nuget/MudBlazor.Extensions@9.16.0-prev-2612231232-main
+- pkg:nuget/MudBlazor.Extensions@9.16.0-prev-2612231245
+- pkg:nuget/MudBlazor.Extensions@9.16.0-prev-2612231247-main
 - pkg:nuget/MudBlazor.Extensions@9.4.1-prev-260511150
 - pkg:nuget/MudBlazor.Extensions@9.4.1-prev-260511151-main
 - pkg:nuget/MudBlazor.Extensions@9.4.2-prev-2605201013
