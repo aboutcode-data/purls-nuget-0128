@@ -12,6 +12,7 @@
 - pkg:nuget/VirtoCommerce.PageBuilderModule.Data.PostgreSql@3.1029.0
 - pkg:nuget/VirtoCommerce.PageBuilderModule.Data.PostgreSql@3.1032.0
 - pkg:nuget/VirtoCommerce.PageBuilderModule.Data.PostgreSql@3.1032.5
+- pkg:nuget/VirtoCommerce.PageBuilderModule.Data.PostgreSql@3.1032.6
 - pkg:nuget/VirtoCommerce.PageBuilderModule.Data.PostgreSql@3.1038.0
 - pkg:nuget/VirtoCommerce.PageBuilderModule.Data.PostgreSql@3.1040.0
 - pkg:nuget/VirtoCommerce.PageBuilderModule.Data.PostgreSql@3.819.0

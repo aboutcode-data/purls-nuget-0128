@@ -19,6 +19,9 @@
 - pkg:nuget/Soenneker.Quo.HttpClients@11.0.212
 - pkg:nuget/Soenneker.Quo.HttpClients@11.0.217
 - pkg:nuget/Soenneker.Quo.HttpClients@11.0.222
+- pkg:nuget/Soenneker.Quo.HttpClients@11.0.233
+- pkg:nuget/Soenneker.Quo.HttpClients@11.0.234
+- pkg:nuget/Soenneker.Quo.HttpClients@11.0.236
 - pkg:nuget/Soenneker.Quo.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Quo.HttpClients@4.0.109
 - pkg:nuget/Soenneker.Quo.HttpClients@4.0.114
