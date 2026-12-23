@@ -86,3 +86,4 @@
 - pkg:nuget/Z.EntityFramework.Classic.DynamicLinq@1.6.6
 - pkg:nuget/Z.EntityFramework.Classic.DynamicLinq@1.6.7
 - pkg:nuget/Z.EntityFramework.Classic.DynamicLinq@1.6.8
+- pkg:nuget/Z.EntityFramework.Classic.DynamicLinq@1.8.2
