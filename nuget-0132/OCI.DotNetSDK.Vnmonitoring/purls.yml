@@ -49,6 +49,7 @@
 - pkg:nuget/OCI.DotNetSDK.Vnmonitoring@144.1.0
 - pkg:nuget/OCI.DotNetSDK.Vnmonitoring@151.0.0
 - pkg:nuget/OCI.DotNetSDK.Vnmonitoring@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Vnmonitoring@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Vnmonitoring@39.2.0
 - pkg:nuget/OCI.DotNetSDK.Vnmonitoring@39.3.0
 - pkg:nuget/OCI.DotNetSDK.Vnmonitoring@40.0.0

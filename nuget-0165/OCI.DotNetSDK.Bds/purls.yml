@@ -61,6 +61,7 @@
 - pkg:nuget/OCI.DotNetSDK.Bds@15.0.0
 - pkg:nuget/OCI.DotNetSDK.Bds@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Bds@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Bds@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Bds@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Bds@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Bds@17.1.0

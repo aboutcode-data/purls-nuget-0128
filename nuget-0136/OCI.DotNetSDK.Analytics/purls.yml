@@ -60,6 +60,7 @@
 - pkg:nuget/OCI.DotNetSDK.Analytics@15.0.0
 - pkg:nuget/OCI.DotNetSDK.Analytics@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Analytics@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Analytics@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Analytics@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Analytics@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Analytics@17.1.0
