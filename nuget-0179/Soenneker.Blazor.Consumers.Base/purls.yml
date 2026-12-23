@@ -27,6 +27,7 @@
 - pkg:nuget/Soenneker.Blazor.Consumers.Base@11.0.1373
 - pkg:nuget/Soenneker.Blazor.Consumers.Base@11.0.1375
 - pkg:nuget/Soenneker.Blazor.Consumers.Base@11.0.1377
+- pkg:nuget/Soenneker.Blazor.Consumers.Base@11.0.1397
 - pkg:nuget/Soenneker.Blazor.Consumers.Base@3.0.1
 - pkg:nuget/Soenneker.Blazor.Consumers.Base@3.0.10
 - pkg:nuget/Soenneker.Blazor.Consumers.Base@3.0.100
