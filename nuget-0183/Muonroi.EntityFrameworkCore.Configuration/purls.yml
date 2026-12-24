@@ -14,3 +14,4 @@
 - pkg:nuget/Muonroi.EntityFrameworkCore.Configuration@1.0.0-alpha.9
 - pkg:nuget/Muonroi.EntityFrameworkCore.Configuration@2.0.0
 - pkg:nuget/Muonroi.EntityFrameworkCore.Configuration@2.0.1
+- pkg:nuget/Muonroi.EntityFrameworkCore.Configuration@3.1.0
