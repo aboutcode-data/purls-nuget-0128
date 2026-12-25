@@ -1099,6 +1099,7 @@
 - pkg:nuget/Credfeto.Database.SqlServer@1.2.252.3268-main
 - pkg:nuget/Credfeto.Database.SqlServer@1.2.252.3269-main
 - pkg:nuget/Credfeto.Database.SqlServer@1.2.252.3274-pull-233-merge
+- pkg:nuget/Credfeto.Database.SqlServer@1.2.252.3275-main
 - pkg:nuget/Credfeto.Database.SqlServer@1.2.26.703-main
 - pkg:nuget/Credfeto.Database.SqlServer@1.2.26.704-main
 - pkg:nuget/Credfeto.Database.SqlServer@1.2.26.705-main
