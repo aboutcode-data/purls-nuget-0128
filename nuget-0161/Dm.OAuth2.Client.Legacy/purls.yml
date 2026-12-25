@@ -1,4 +1,5 @@
 - pkg:nuget/Dm.OAuth2.Client.Legacy@1.0.10
 - pkg:nuget/Dm.OAuth2.Client.Legacy@1.0.11
+- pkg:nuget/Dm.OAuth2.Client.Legacy@1.0.19
 - pkg:nuget/Dm.OAuth2.Client.Legacy@1.0.8
 - pkg:nuget/Dm.OAuth2.Client.Legacy@1.0.9
