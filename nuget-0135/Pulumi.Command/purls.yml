@@ -427,5 +427,7 @@
 - pkg:nuget/Pulumi.Command@1.4.0-alpha.1797831601
 - pkg:nuget/Pulumi.Command@1.4.0-alpha.1798140284
 - pkg:nuget/Pulumi.Command@1.4.0-alpha.1798140405
+- pkg:nuget/Pulumi.Command@1.4.0-alpha.1798225947
+- pkg:nuget/Pulumi.Command@1.4.0-alpha.1798225989
 - pkg:nuget/Pulumi.Command@4.5.0
 - pkg:nuget/Pulumi.Command@4.6.0-alpha.1662390243%2B5c22c9dd
