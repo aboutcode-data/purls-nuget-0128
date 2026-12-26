@@ -161,6 +161,7 @@
 - pkg:nuget/StockSharp.Studio.Core@5.0.248
 - pkg:nuget/StockSharp.Studio.Core@5.0.249
 - pkg:nuget/StockSharp.Studio.Core@5.0.25
+- pkg:nuget/StockSharp.Studio.Core@5.0.251
 - pkg:nuget/StockSharp.Studio.Core@5.0.26
 - pkg:nuget/StockSharp.Studio.Core@5.0.27
 - pkg:nuget/StockSharp.Studio.Core@5.0.28

@@ -19,6 +19,7 @@
 - pkg:nuget/StockSharp.Diagram.Core@5.0.122
 - pkg:nuget/StockSharp.Diagram.Core@5.0.125
 - pkg:nuget/StockSharp.Diagram.Core@5.0.126
+- pkg:nuget/StockSharp.Diagram.Core@5.0.128
 - pkg:nuget/StockSharp.Diagram.Core@5.0.13
 - pkg:nuget/StockSharp.Diagram.Core@5.0.14
 - pkg:nuget/StockSharp.Diagram.Core@5.0.15
