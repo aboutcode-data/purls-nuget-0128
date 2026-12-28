@@ -80,3 +80,6 @@
 - pkg:nuget/Eventuous.RabbitMq@0.8.4
 - pkg:nuget/Eventuous.RabbitMq@0.9.0
 - pkg:nuget/Eventuous.RabbitMq@0.9.1
+- pkg:nuget/Eventuous.RabbitMq@1.0.0-alpha.0.12
+- pkg:nuget/Eventuous.RabbitMq@1.0.0-alpha.0.19
+- pkg:nuget/Eventuous.RabbitMq@1.0.0-alpha.0.22
