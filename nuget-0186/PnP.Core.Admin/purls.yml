@@ -944,9 +944,11 @@
 - pkg:nuget/PnP.Core.Admin@1.19.37-nightly
 - pkg:nuget/PnP.Core.Admin@1.19.38-nightly
 - pkg:nuget/PnP.Core.Admin@1.19.4-nightly
+- pkg:nuget/PnP.Core.Admin@1.19.41-nightly
 - pkg:nuget/PnP.Core.Admin@1.19.43-nightly
 - pkg:nuget/PnP.Core.Admin@1.19.5-nightly
 - pkg:nuget/PnP.Core.Admin@1.19.50-nightly
+- pkg:nuget/PnP.Core.Admin@1.19.51-nightly
 - pkg:nuget/PnP.Core.Admin@1.19.6-nightly
 - pkg:nuget/PnP.Core.Admin@1.3.75-nightly
 - pkg:nuget/PnP.Core.Admin@1.3.76-nightly
