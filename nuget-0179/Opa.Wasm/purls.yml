@@ -33,3 +33,4 @@
 - pkg:nuget/Opa.Wasm@0.82.0
 - pkg:nuget/Opa.Wasm@0.9.0
 - pkg:nuget/Opa.Wasm@0.90.0
+- pkg:nuget/Opa.Wasm@0.95.0
