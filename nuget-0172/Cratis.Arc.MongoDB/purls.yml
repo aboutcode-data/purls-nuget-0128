@@ -130,3 +130,8 @@
 - pkg:nuget/Cratis.Arc.MongoDB@25.68.0
 - pkg:nuget/Cratis.Arc.MongoDB@25.75.1
 - pkg:nuget/Cratis.Arc.MongoDB@25.79.1
+- pkg:nuget/Cratis.Arc.MongoDB@25.80.0
+- pkg:nuget/Cratis.Arc.MongoDB@25.81.1
+- pkg:nuget/Cratis.Arc.MongoDB@25.85.0
+- pkg:nuget/Cratis.Arc.MongoDB@25.86.0
+- pkg:nuget/Cratis.Arc.MongoDB@25.87.0
