@@ -141,3 +141,4 @@
 - pkg:nuget/Eventuous.Projections.MongoDB@0.9.1
 - pkg:nuget/Eventuous.Projections.MongoDB@1.0.0-alpha.0.12
 - pkg:nuget/Eventuous.Projections.MongoDB@1.0.0-alpha.0.19
+- pkg:nuget/Eventuous.Projections.MongoDB@1.0.0-alpha.0.23
