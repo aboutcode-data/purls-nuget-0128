@@ -22,6 +22,7 @@
 - pkg:nuget/Soenneker.Shippo.OpenApiClientUtil@11.0.279
 - pkg:nuget/Soenneker.Shippo.OpenApiClientUtil@11.0.281
 - pkg:nuget/Soenneker.Shippo.OpenApiClientUtil@11.0.285
+- pkg:nuget/Soenneker.Shippo.OpenApiClientUtil@11.0.288
 - pkg:nuget/Soenneker.Shippo.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Shippo.OpenApiClientUtil@4.0.108
 - pkg:nuget/Soenneker.Shippo.OpenApiClientUtil@4.0.11
