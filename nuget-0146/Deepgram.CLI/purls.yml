@@ -15,4 +15,5 @@
 - pkg:nuget/Deepgram.CLI@1.0.7-dev.65
 - pkg:nuget/Deepgram.CLI@1.0.7-dev.73
 - pkg:nuget/Deepgram.CLI@1.0.7-dev.75
+- pkg:nuget/Deepgram.CLI@1.0.7-dev.84
 - pkg:nuget/Deepgram.CLI@1.0.7-dev.9
