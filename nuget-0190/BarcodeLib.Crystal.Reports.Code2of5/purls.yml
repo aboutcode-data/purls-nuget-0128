@@ -14,3 +14,5 @@
 - pkg:nuget/BarcodeLib.Crystal.Reports.Code2of5@7.4.0.47
 - pkg:nuget/BarcodeLib.Crystal.Reports.Code2of5@7.4.0.50
 - pkg:nuget/BarcodeLib.Crystal.Reports.Code2of5@7.4.0.54
+- pkg:nuget/BarcodeLib.Crystal.Reports.Code2of5@7.4.0.59
+- pkg:nuget/BarcodeLib.Crystal.Reports.Code2of5@7.4.0.60
