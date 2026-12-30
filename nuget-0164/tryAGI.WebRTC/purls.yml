@@ -9,6 +9,7 @@
 - pkg:nuget/tryAGI.WebRTC@0.2.10-dev.46
 - pkg:nuget/tryAGI.WebRTC@0.2.10-dev.51
 - pkg:nuget/tryAGI.WebRTC@0.2.10-dev.69
+- pkg:nuget/tryAGI.WebRTC@0.2.10-dev.71
 - pkg:nuget/tryAGI.WebRTC@0.2.2
 - pkg:nuget/tryAGI.WebRTC@0.2.3-dev.1
 - pkg:nuget/tryAGI.WebRTC@0.2.3-dev.2
