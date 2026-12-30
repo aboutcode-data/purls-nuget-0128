@@ -21,3 +21,4 @@
 - pkg:nuget/ktsu.ImGui.Probes@3.79.0
 - pkg:nuget/ktsu.ImGui.Probes@3.80.0
 - pkg:nuget/ktsu.ImGui.Probes@3.9.0
+- pkg:nuget/ktsu.ImGui.Probes@4.1.1
