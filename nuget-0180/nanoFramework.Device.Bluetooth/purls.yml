@@ -59,3 +59,4 @@
 - pkg:nuget/nanoFramework.Device.Bluetooth@1.1.92
 - pkg:nuget/nanoFramework.Device.Bluetooth@1.1.97
 - pkg:nuget/nanoFramework.Device.Bluetooth@1.1.98
+- pkg:nuget/nanoFramework.Device.Bluetooth@2.0.0-preview.36
