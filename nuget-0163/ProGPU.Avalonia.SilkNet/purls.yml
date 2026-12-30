@@ -6,6 +6,7 @@
 - pkg:nuget/ProGPU.Avalonia.SilkNet@11.3.18-preview.49
 - pkg:nuget/ProGPU.Avalonia.SilkNet@11.3.20-preview.61
 - pkg:nuget/ProGPU.Avalonia.SilkNet@11.3.20-preview.69
+- pkg:nuget/ProGPU.Avalonia.SilkNet@11.3.20-preview.71
 - pkg:nuget/ProGPU.Avalonia.SilkNet@12.0.5-preview.0
 - pkg:nuget/ProGPU.Avalonia.SilkNet@12.0.5-preview.1
 - pkg:nuget/ProGPU.Avalonia.SilkNet@12.0.5-preview.28
