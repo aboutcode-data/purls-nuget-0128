@@ -22,6 +22,8 @@
 - pkg:nuget/Soenneker.SendGrid.Validation@11.0.1972
 - pkg:nuget/Soenneker.SendGrid.Validation@11.0.1977
 - pkg:nuget/Soenneker.SendGrid.Validation@11.0.1979
+- pkg:nuget/Soenneker.SendGrid.Validation@11.0.1985
+- pkg:nuget/Soenneker.SendGrid.Validation@11.0.1986
 - pkg:nuget/Soenneker.SendGrid.Validation@2.1.1
 - pkg:nuget/Soenneker.SendGrid.Validation@2.1.10
 - pkg:nuget/Soenneker.SendGrid.Validation@2.1.11
