@@ -23,7 +23,9 @@
 - pkg:nuget/FluentCertificates.Finder@0.26.1-ci.3
 - pkg:nuget/FluentCertificates.Finder@0.26.1-ci.7
 - pkg:nuget/FluentCertificates.Finder@0.26.1-ci.9
+- pkg:nuget/FluentCertificates.Finder@0.28.1-ci.36
 - pkg:nuget/FluentCertificates.Finder@0.28.1-ci.7
+- pkg:nuget/FluentCertificates.Finder@0.28.1-ci.94
 - pkg:nuget/FluentCertificates.Finder@0.3.0
 - pkg:nuget/FluentCertificates.Finder@0.3.2
 - pkg:nuget/FluentCertificates.Finder@0.3.2-ci.1
