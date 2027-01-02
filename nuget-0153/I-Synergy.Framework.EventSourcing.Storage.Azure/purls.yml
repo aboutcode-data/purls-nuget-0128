@@ -38,3 +38,4 @@
 - pkg:nuget/I-Synergy.Framework.EventSourcing.Storage.Azure@2026.11208.10631-preview
 - pkg:nuget/I-Synergy.Framework.EventSourcing.Storage.Azure@2026.11212.10227-preview
 - pkg:nuget/I-Synergy.Framework.EventSourcing.Storage.Azure@2026.11225.10823
+- pkg:nuget/I-Synergy.Framework.EventSourcing.Storage.Azure@2027.10102.11056
