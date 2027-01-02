@@ -11,6 +11,8 @@
 - pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.10.0-alpha.202609231255
 - pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.10.0-alpha.202609241012
 - pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.10.0-alpha.202609241039
+- pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.10.2
+- pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.10.3-alpha.202701020806
 - pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.6.1
 - pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.6.3
 - pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.7.0
@@ -20,3 +22,5 @@
 - pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.8.3-alpha.202609021247
 - pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.9.0
 - pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.9.1-alpha.202609071026
+- pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.9.3
+- pkg:nuget/Carrigan.SqlTools.Clients.SqlServer@0.9.4-alpha.202701020745
