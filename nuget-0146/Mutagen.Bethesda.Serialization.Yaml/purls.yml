@@ -70,6 +70,7 @@
 - pkg:nuget/Mutagen.Bethesda.Serialization.Yaml@1.37.1
 - pkg:nuget/Mutagen.Bethesda.Serialization.Yaml@1.38.0-alpha.0
 - pkg:nuget/Mutagen.Bethesda.Serialization.Yaml@1.4.0
+- pkg:nuget/Mutagen.Bethesda.Serialization.Yaml@1.40.0-alpha.0
 - pkg:nuget/Mutagen.Bethesda.Serialization.Yaml@1.5.0
 - pkg:nuget/Mutagen.Bethesda.Serialization.Yaml@1.8.0
 - pkg:nuget/Mutagen.Bethesda.Serialization.Yaml@1.9.0
