@@ -1,4 +1,5 @@
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore@0.12.0-alpha
+- pkg:nuget/Compze.Teventive.MemoryImageStateStore@0.125.0-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore@0.16.0-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore@0.20.4-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore@0.20.5-alpha
