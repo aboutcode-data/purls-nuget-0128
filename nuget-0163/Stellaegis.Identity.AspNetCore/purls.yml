@@ -1,3 +1,5 @@
 - pkg:nuget/Stellaegis.Identity.AspNetCore@6.0.0
 - pkg:nuget/Stellaegis.Identity.AspNetCore@9.0.0
 - pkg:nuget/Stellaegis.Identity.AspNetCore@9.0.1
+- pkg:nuget/Stellaegis.Identity.AspNetCore@9.3.0
+- pkg:nuget/Stellaegis.Identity.AspNetCore@9.5.0
